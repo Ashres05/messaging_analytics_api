@@ -1,7 +1,7 @@
 [project]
-name = "anniversary-wrapped"
+name = "messaging-analytics-api"
 version = "0.1.0"
-description = "Anniversary Webapp inspired by Spotify Wrapped."
+description = "Instagram and SMS analytics API and ETL pipeline."
 readme = "README.md"
 authors = [
     { name = "Ashres05", email = "ashres05@gmail.com" }
@@ -11,12 +11,8 @@ dependencies = [
     "etl",
 ]
 
-[project.scripts]
-anniversary-wrapped = "anniversary_wrapped:main"
-
-[build-system]
-requires = ["uv_build>=0.13.15,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
 
 [tool.uv.workspace]
 members = ["etl", "backend"]
@@ -33,4 +29,3 @@ addopts = "--basetemp=.pytest_tmp"
 dev = [
     "pytest>=9.2.0",
 ]
-

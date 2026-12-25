@@ -14,9 +14,9 @@ resolution-markers = [
 
 [manifest]
 members = [
-    "anniversary-wrapped",
     "backend",
     "etl",
+    "messaging-analytics-api",
 ]
 
 [[package]]
@@ -27,25 +27,6 @@ sdist = { url = "https://files.pythonhosted.org/packages/b3/92/2c3e2ad5ce9683876
 wheels = [
     { url = "https://files.pythonhosted.org/packages/72/15/504337e302d070bd2ff2f39418bb17d2ad73c662c403a4f37cb4e5c5b237/agent_detector-2.0.0-py3-none-any.whl", hash = "sha256:22c6a1c9c23894a12f55aea625f060b8d3330fba774de72d02d5442bb580417f", size = 9352, upload-time = "2026-09-02T14:19:50.971Z" },
 ]
-
-[[package]]
-name = "anniversary-wrapped"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "etl" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "pytest" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "etl", editable = "etl" }]
-
-[package.metadata.requires-dev]
-dev = [{ name = "pytest", specifier = ">=9.2.0" }]
 
 [[package]]
 name = "annotated-doc"
@@ -962,6 +943,25 @@ sdist = { url = "https://files.pythonhosted.org/packages/d6/54/cfe61301667036ec9
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl", hash = "sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8", size = 9979, upload-time = "2022-08-14T12:40:09.779Z" },
 ]
+
+[[package]]
+name = "messaging-analytics-api"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "etl" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "etl", editable = "etl" }]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=9.2.0" }]
 
 [[package]]
 name = "opentelemetry-api"

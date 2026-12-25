@@ -5,7 +5,6 @@
 **/__pycache__
 **/*.pyc
 etl/data
-frontend
 logging
 .pytest_cache
 .pytest_tmp

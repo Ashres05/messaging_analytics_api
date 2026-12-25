@@ -1,6 +1,7 @@
 [project]
 name = "backend"
 version = "0.1.0"
+description = "Headless FastAPI service for messaging analytics (metrics and S3 images)."
 requires-python = ">=3.11"
 dependencies = [
     "boto3>=1.45.3",

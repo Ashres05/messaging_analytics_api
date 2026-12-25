@@ -1,7 +1,7 @@
 [project]
 name = "etl"
 version = "0.1.0"
-description = "Anniversary Webapp inspired by Spotify Wrapped."
+description = "SMS and Instagram ETL pipeline for the messaging analytics API."
 authors = [
     { name = "Ashres05", email = "ashres05@gmail.com" }
 ]

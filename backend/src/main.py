@@ -140,7 +140,6 @@ def get_wrapped_metrics() -> list[dict]:
     summary_collection = db[settings.mongodb_collection_summary]
     return list(summary_collection.find({}, {"_id": 0}))
 
-# TODO: Create admin endpoint to invalidate/reset cache.
 
 app.include_router(router)
 handler = Mangum(app, lifespan="off")

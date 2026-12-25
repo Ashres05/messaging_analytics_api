@@ -75,7 +75,7 @@ Run parsers from the repo root:
 uv run python etl/run_parsers.py
 ```
 
-The job stages collections, then replaces `MONGODB_COLLECTION_SMS`, `MONGODB_COLLECTION_INSTAGRAM`, and `MONGODB_COLLECTION_SUMMARY`.
+The job stages each non-empty collection, then replaces its target (`MONGODB_COLLECTION_SMS`, `MONGODB_COLLECTION_INSTAGRAM`, `MONGODB_COLLECTION_SUMMARY`). Empty parser output is skipped and leaves the existing target collection unchanged.
 
 ### 4. API (local)
 

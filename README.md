@@ -1,6 +1,6 @@
 # Messaging Analytics API
 
-Headless Instagram and SMS analytics API with a batch ETL pipeline. Message exports are parsed into MongoDB; a FastAPI service then serves cached summary metrics and presigned S3 image URLs. Conversion from the former Anniversary Wrapped website is complete.
+Headless Instagram and SMS analytics API with a batch ETL pipeline. Message exports are parsed into MongoDB; a FastAPI service then serves cached summary metrics and presigned S3 image URLs.
 
 ## Architecture
 
